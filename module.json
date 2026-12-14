@@ -1,0 +1,38 @@
+{
+  "id": "meta-standards",
+  "requires": [
+    "meta-core",
+    "meta-extensions"
+  ],
+  "assets": [
+    {
+      "file": "iso12207/iso12207.ttl",
+      "namespace": "https://meta.linked.archi/iso12207#"
+    },
+    {
+      "file": "iso15288/iso15288.ttl",
+      "namespace": "https://meta.linked.archi/iso15288#"
+    },
+    {
+      "file": "iso25010/iso25010.ttl",
+      "namespace": "https://meta.linked.archi/iso25010#"
+    },
+    {
+      "file": "iso25011/iso25011.ttl",
+      "namespace": "https://meta.linked.archi/iso25011#"
+    },
+    {
+      "file": "iso25012/iso25012.ttl",
+      "namespace": "https://meta.linked.archi/iso25012#"
+    },
+    {
+      "file": "iso42010/iso42010.ttl",
+      "namespace": "https://meta.linked.archi/iso42010#"
+    },
+    {
+      "file": "iso42020/iso42020.ttl",
+      "namespace": "https://meta.linked.archi/iso42020#"
+    }
+  ],
+  "staticAssets": []
+}
