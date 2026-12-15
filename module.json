@@ -15,15 +15,33 @@
     },
     {
       "file": "iso25010/iso25010.ttl",
-      "namespace": "https://meta.linked.archi/iso25010#"
+      "namespace": "https://meta.linked.archi/iso25010#",
+      "previousVersions": [
+        {
+          "version": "0.1.0",
+          "file": "iso25010/versions/0.1.0/iso25010.ttl"
+        }
+      ]
     },
     {
       "file": "iso25011/iso25011.ttl",
-      "namespace": "https://meta.linked.archi/iso25011#"
+      "namespace": "https://meta.linked.archi/iso25011#",
+      "previousVersions": [
+        {
+          "version": "0.1.0",
+          "file": "iso25011/versions/0.1.0/iso25011.ttl"
+        }
+      ]
     },
     {
       "file": "iso25012/iso25012.ttl",
-      "namespace": "https://meta.linked.archi/iso25012#"
+      "namespace": "https://meta.linked.archi/iso25012#",
+      "previousVersions": [
+        {
+          "version": "0.1.0",
+          "file": "iso25012/versions/0.1.0/iso25012.ttl"
+        }
+      ]
     },
     {
       "file": "iso42010/iso42010.ttl",
@@ -31,7 +49,13 @@
     },
     {
       "file": "iso42020/iso42020.ttl",
-      "namespace": "https://meta.linked.archi/iso42020#"
+      "namespace": "https://meta.linked.archi/iso42020#",
+      "previousVersions": [
+        {
+          "version": "0.1.0",
+          "file": "iso42020/versions/0.1.0/iso42020.ttl"
+        }
+      ]
     }
   ],
   "staticAssets": []
